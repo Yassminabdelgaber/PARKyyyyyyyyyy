@@ -1,0 +1,166 @@
+
+.pill { font-size: 13px; }
+.tag { font-size: 12px; }
+
+.faq h2 { font-size: clamp(22px, 3vw, 30px); }
+
+
+
+.join__inner { max-width: 1000px; }
+.join__text h2 { font-size: clamp(24px, 3.2vw, 34px); max-width: none; }
+.join__text p { font-size: 14px; max-width: 380px; }
+.join__card { padding: 28px; gap: 14px; }
+.join__card h3 { font-size: 20px; }
+.join__lead { font-size: 13px; margin-top: -6px; }
+.join__grid { gap: 14px 12px; }
+.field label { font-size: 12.5px; }
+.field input, .field select { font-size: 13.5px; padding: 11px 12px; border-radius: 8px; }
+.join__submit { padding: 13px; font-size: 15px; }
+.join__note { font-size: 11.5px; }
+.greq__hint { font-size: 12px; }
+
+.faq__inner { max-width: 720px; }
+.faq__q { font-size: 14.5px; padding: 14px 18px; text-align: start; }
+.faq__a p { font-size: 13.5px; padding-inline: 18px; }
+.faq__item.is-open .faq__a p { padding: 0 18px 16px; }
+
+
+.gcta__card { max-width: 720px; padding: 14px 20px; }
+.gcta__text b { font-size: 15px; }
+.gcta__text small { font-size: 12px; }
+.gcta__go { font-size: 13px; }
+
+.ghead .container { max-width: 1000px; }
+.ghead__crumbs { font-size: 12px; }
+.ghead h1 { font-size: clamp(24px, 4vw, 34px); }
+.ghead__badge { font-size: 11px; }
+
+.fcta__text h3 { font-size: clamp(17px, 2.2vw, 22px); }
+.fcta__text p { font-size: 13px; }
+.fcta__btn { font-size: 14px; padding: 11px 24px; }
+.fbrand p { font-size: 13px; max-width: 300px; }
+.fbrand__name b { font-size: 18px; }
+.fbrand__name small { font-size: 11px; }
+.fcol h4 { font-size: 15px; }
+.fcol li a, .fcol--contact li { font-size: 13px; }
+.fcol--contact li a { transition: color 0.2s; }
+.fcol--contact li a:hover { color: var(--pink); transform: none; }
+.footer__bottom { font-size: 12px; }
+.footer .container { max-width: 1100px; }
+
+[dir="ltr"] .progress i { transform-origin: left; }
+[dir="ltr"] .fcol li a:hover { transform: translateX(5px); }
+[dir="ltr"] .gcta__card:hover .gcta__go i { transform: translateX(5px); }
+.navbar.is-open .navbar__inner { height: 62px; }
+
+/* ---------- 3) Tablet ---------- */
+@media (max-width: 860px) {
+  .join__text p { max-width: none; }
+  .footer__grid { grid-template-columns: 1fr 1fr; }
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 560px) {
+  .join { padding: 40px 0; }
+  .join__card { padding: 20px; }
+  .join__grid { grid-template-columns: 1fr; }
+  .field--full { grid-column: auto; }
+  .fcta { padding: 18px; }
+  .fcta__btn { width: 100%; text-align: center; }
+  .footer__grid { grid-template-columns: 1fr; gap: 26px; }
+  .lask .btn { width: 100%; text-align: center; }
+  .totop { bottom: 14px; inset-inline-start: 14px; }
+}
+
+html { overflow-x: clip; }
+section, footer, aside { overflow-x: clip; }
+
+/* =========================================================
+   PARKY RESPONSIVE PASS — shared safeguards and page layouts
+   ========================================================= */
+*, *::before, *::after { min-width: 0; }
+html, body, #root { width: 100%; max-width: 100%; overflow-x: clip; }
+img, video, svg, canvas { max-width: 100%; }
+.container { width: min(1120px, calc(100% - 48px)); }
+button, input, select, textarea { max-width: 100%; }
+button, a { -webkit-tap-highlight-color: transparent; }
+
+@media (max-width: 1024px) {
+  .container { width: min(100% - 40px, 920px); }
+  .feat__wrap, .gx__layout, .owner-dashboard__grid { gap: 24px; }
+  .dl__inner { gap: 30px; }
+  .pp__hero-layout { gap: 26px; }
+}
+
+@media (max-width: 768px) {
+  .container { width: calc(100% - 36px); }
+  section:not(.jr) { scroll-margin-top: 68px; }
+  .feat__wrap, .gx__layout, .owner-dashboard__grid,
+  .pp__hero-layout, .guard-request__layout, .join__inner,
+  .dl__inner { grid-template-columns: 1fr !important; }
+  .feat__stage, .feat__phone { max-width: 100%; }
+  .pp__photo, .pt__photo { max-width: 100%; }
+  .pp__copy { max-width: 100%; }
+  .owner-steps__inner { grid-template-columns: 1fr; }
+  .lbody__grid, .lrelated__grid { grid-template-columns: 1fr; }
+  .footer__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .join__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dl__phones { max-width: 520px; margin-inline: auto; }
+  .dl__points { flex-wrap: wrap; }
+  .navbar .container { width: calc(100% - 28px); }
+  .navbar__inner { min-height: 60px; }
+  .mnav { padding-inline: 18px; }
+  .jr { height: 430vh; }
+  .jr__sticky { padding-inline: 12px; }
+}
+
+@media (max-width: 560px) {
+  .container { width: calc(100% - 30px); }
+  body { font-size: 14px; }
+  h1 { font-size: clamp(29px, 9vw, 42px); }
+  h2 { text-wrap: balance; }
+  .pt__actions, .about-parky__actions { width: 100%; }
+  .feat { padding-block: 56px; }
+  .feat__tabs { flex-wrap: wrap; }
+  .feat__tab { flex: 1 1 42%; }
+  .fs__sheet { width: min(100%, 360px); }
+  .gx__panel { width: 100%; }
+  .gx__floors { display: flex; flex-wrap: wrap; }
+  .gx__floors button { flex: 1 1 60px; }
+  .owner-cards, .owner-steps__list { grid-template-columns: 1fr; }
+  .join__grid { grid-template-columns: 1fr; }
+  .join__card { width: 100%; padding: 20px 16px; }
+  .field--full { grid-column: auto; }
+  .address-picker__button, .map-picker__search { width: 100%; }
+  .guard-request__panel { width: 100%; }
+  .pp__steps, .pt__perks { grid-template-columns: 1fr; }
+  .footer__grid { grid-template-columns: 1fr; }
+  .footer__bottom { flex-wrap: wrap; gap: 10px; justify-content: center; text-align: center; }
+  .fcta { flex-direction: column; align-items: stretch; text-align: center; }
+  .fcta__btn { width: 100%; }
+  .dl__stores { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .dl__store { min-width: 0; justify-content: center; }
+  .dl__qrCard { width: 100%; }
+  .jr { height: 430vh; }
+  .jr__head { flex-wrap: wrap; }
+  .jr__title { font-size: clamp(20px, 6vw, 28px); }
+  .jr__stage { max-width: calc(100vw - 30px); }
+  .navbar__inner { height: 58px; }
+  .logo__text { font-size: 15px; }
+  .burger { flex: 0 0 38px; }
+  .mnav__actions .btn { width: 100%; }
+}
+
+@media (max-width: 380px) {
+  .container { width: calc(100% - 24px); }
+  .navbar .container { width: calc(100% - 20px); }
+  .navbar__inner { gap: 8px; }
+  .logo { gap: 5px; }
+  .logo__mark { width: 30px; height: 28px; }
+  .dl__stores { grid-template-columns: 1fr; }
+  .about-parky__actions { grid-template-columns: 1fr; }
+}
+
+@media (hover: none) {
+  .btn:hover, .about-parky__actions .btn:hover { transform: none; }
+}
